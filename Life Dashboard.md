@@ -924,7 +924,7 @@ async function loadBody(today) {
   const cut = hm(new Date(+NOW - 90 * 60e3));
   const left = plan.filter(x => !x.real && x.t > lastAte && x.t >= cut);
   R.eat = set && (set.kcal || set.prot) ? { kcal: [Math.round(f0 ? f0.kcal : 0), set.kcal], protein: [Math.round(f0 ? f0.prot : 0), set.prot],
-    nextMeal: !f0 ? "Nothing logged for today yet" : left.length ? `${h12(left[0].t)} ${left[0].what.slice(0, 60)}` : (plan.length ? "Everything planned is eaten" : "No meal plan for today yet") } : null;
+    nextMeal: !f0 ? "Nothing logged for today yet" : left.length ? `${h12(left[0].t)} ${left[0].what.length > 60 ? left[0].what.slice(0, 60).replace(/\s+\S*$/, "") + "…" : left[0].what}` : (plan.length ? "Everything planned is eaten" : "No meal plan for today yet") } : null;
   R.meals = f0 ? [...f0.items.map(x => ({ t: x.t, what: [x.meal, x.what].filter(Boolean).join(": "), kcal: x.kcal, p: x.p })),
                   ...left.map(x => ({ t: x.t, what: x.what, kcal: x.kcal ?? 0, p: x.p ?? 0, plan: true }))] : [];
 
@@ -1287,13 +1287,13 @@ function wxView(W) {
   let rain, lv;
   if (!late && (c.precipitation > 0 || wxWet(c.weather_code))) { rain = "It's raining now, bring an umbrella"; lv = 2; }
   else if (first) { rain = `${when}Bring an umbrella: rain likely from ${hr12(first.h)} (${Math.max(...hs.filter(x => x.t >= first.t).map(x => x.pp))}%)`; lv = 2; }
-  else if (pmax >= 30) { rain = `${when}Bring a compact umbrella: rain chance up to ${pmax}%`; lv = 1; }
-  else { rain = `${when}No umbrella needed: rain chance up to ${pmax}%`; lv = 0; }
+  else if (pmax >= 30) { rain = `${when}Bring a compact umbrella (rain chance ${pmax}%)`; lv = 1; }
+  else { rain = `${when}No umbrella needed (rain chance ${pmax}%)`; lv = 0; }
   const fmin = r0(Math.min(...hs.map(x => x.feel))), fmax = r0(Math.max(...hs.map(x => x.feel)));
   const uv = Math.max(...hs.map(x => x.uv)), ws = r0(Math.max(...hs.map(x => x.ws))), more = [];
-  more.push(fmin <= 54 ? `Cold, wear a warm coat (feels like ${fmin}° at the lowest)` : fmin <= 63 ? `Wear a jacket (feels like ${fmin}° at the lowest)` : fmin <= 70 ? `Bring a light jacket (feels like ${fmin}° at the lowest)`
+  more.push(fmin <= 54 ? `Wear a warm coat (feels like ${fmin}°)` : fmin <= 63 ? `Wear a jacket (feels like ${fmin}°)` : fmin <= 70 ? `Bring a light jacket (feels like ${fmin}°)`
     : fmax >= 90 ? `Hot, drink plenty of water (feels like up to ${fmax}°)` : `No jacket needed (feels like ${fmin}–${fmax}°)`);
-  if (uv >= 6) more.push("Strong UV, wear sunscreen"); else if (uv >= 3) more.push("Put on sunscreen before heading out");
+  if (uv >= 6) more.push("Strong UV, wear sunscreen"); else if (uv >= 3) more.push("Wear sunscreen");
   if (ws >= 20) more.push(`Windy (${ws} mph)`);
   return { temp: r0(c.temperature_2m), nowS: WXC[c.weather_code] || "", lv, rain, more,
     day: `${late ? "Tomorrow" : "Today"} ${WXC[j.daily.weather_code[di]] || ""} ${r0(j.daily.temperature_2m_min[di])}–${r0(j.daily.temperature_2m_max[di])}°`,

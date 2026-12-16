@@ -46,7 +46,7 @@ Rule: anything I've photographed once and eaten once goes in here. After that, I
 | Chicken paitan ramen, drank half the broth | One bowl | 700 | 32 |
 | Turkey club from the deli | One sandwich | 680 | 38 |
 | Side of steamed broccoli (a little sauce) | One side | 60 | 2 |
-| Portillo's: two Chicago-style hot dogs (fries not included; regular fries are about 350 cal, 5 g) | One order | 560 | 22 |
+| Portillo's: two jumbo Chicago-style hot dogs (fries not included; regular fries are about 350 cal, 6 g) | One order | 560 | 36 |
 | Cup of ramen from the corner store | One cup | 290 | 6 |
 
 ## Sugary drinks (large size, est.)

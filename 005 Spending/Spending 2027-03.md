@@ -34,7 +34,7 @@ Newest first.
 | 2027-03-04 | 7-Eleven — Fairlife protein shake | 3.50 | Convenience store | Apple Pay |  |  |
 | 2027-03-04 | 7-Eleven — banana + two hard-boiled eggs (before climbing) | 4.51 | Eating out | Apple Pay |  |  |
 | 2027-03-04 | Starbucks — iced matcha latte | 6.75 | Sugary drinks | Apple Pay |  |  |
-| 2027-03-04 | 7-Eleven — egg white sandwich + string cheese | 6.99 | Eating out | Apple Pay |  |  |
+| 2027-03-04 | 7-Eleven — PB&J Uncrustable + string cheese | 6.99 | Eating out | Apple Pay |  |  |
 | 2027-03-04 | USPS — certified mail, contract to the cafe | 9.00 | Work | Apple Pay |  |  |
 | 2027-03-04 | Coffee shop downstairs — drip coffee | 3.50 | Coffee | Apple Pay |  |  |
 | 2027-03-03 | 7-Eleven — Fairlife protein shakes, 2 bottles | 7.00 | Convenience store | Apple Pay |  |  |

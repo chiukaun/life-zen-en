@@ -20,7 +20,7 @@ One per line, newest on top, dated. The bookkeeper suggests candidates in the da
 
 ## Monthly budget
 
-- Everyday spending: $1,200 a month (climbing membership, food, drinks, transportation, the cat, and fun all count)
+- Everyday spending: $1,400 a month (climbing membership, food, drinks, transportation, the cat, and fun all count)
 - Fixed costs don't count toward the monthly budget: rent, phone bill, subscriptions
 - One-time big expenses (plane tickets, electronics, checkups, annual fees) don't get a budget. Look at each one on its own
 - The travel fund gets set aside first and doesn't count as spending
@@ -77,7 +77,7 @@ Weekly totals, newest week on top. Totals only, no individual purchases.
 - Set aside: travel fund $300 (03-05)
 - Sugary drinks: 9 drinks, $58.50. The rule is two a week max. 3 of them were after 3 PM (03-01, 03-02, 03-05)
 - One Uber (03-05, had drinks at the team dinner), within the rule
-- Everyday spending for the month through 03-07: $519.46, with $680.54 left in the budget
+- Everyday spending for the month through 03-07: $519.46, with $880.54 left in the budget
 
 ▋ 02-22–02-28
 
