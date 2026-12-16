@@ -1,0 +1,10 @@
+.DS_Store
+.obsidian/workspace*.json
+.trash/
+.claude/settings.local.json
+# Claudian chat history stays on your own computer and never gets uploaded; the settings file does get uploaded (it gives the assistant full permissions by default)
+.claudian/*
+!.claudian/claudian-settings.json
+
+# If you'd rather not encrypt your spending log, remove the # in front of the line below and the spending files won't be uploaded
+# 005 Spending/
