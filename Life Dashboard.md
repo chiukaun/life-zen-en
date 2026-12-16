@@ -1552,7 +1552,7 @@ const tot = (ML || []).reduce((a, x) => [a[0] + x.kcal, a[1] + x.p], [0, 0]);
 const shopN = D.shop ? D.shop.fresh.length + D.shop.other.length : 0;
 const eatMenu = `<div class="ld-eatmenu">
   ${!ML ? cmd("meals", "What I ate today", "Can't read Nutrition Targets", "")
-    : cmd("meals", "What I ate today", ML.length ? `${ate.length} logged, ${left} more ${left === 1 ? "meal" : "meals"} planned` : "Nothing logged yet",
+    : cmd("meals", "What I ate today", ML.length ? `${ate.length} logged, ${left} to go` : "Nothing logged yet",
     ML.map(x => `<div class="ld-meal${x.plan ? " plan" : ""}"><span class="t ld-px">${h12h(x.t)}</span><span>${esc(x.what)}${x.plan ? " (planned)" : ""}</span>
       <span class="n"><span class="ld-px">${n0(Math.round(x.kcal))}</span> cal · <span class="ld-px">${r1(x.p)}</span> g</span></div>`).join("") +
     `<div class="ld-meal sum"><span></span><span>Total${left ? " (with planned)" : ""}</span><span class="n"><span class="ld-px">${n0(Math.round(tot[0]))}</span> cal · <span class="ld-px">${r1(tot[1])}</span> g</span></div>
@@ -1579,20 +1579,20 @@ h += cell("stats", `<div class="ld-win ld-stats"><div class="ld-tab ld-px">Today
     <div class="ld-sub">Next meal ${esc(e.nextMeal)}</div></div>`}${eatMenu}</div>
   <div class="ld-st-r">${!b ? notYet("Body") : `<div class="ld-stat"><h4>Body${b.now.week ? ` <small>deficit week ${b.now.week}</small>` : ""}</h4>
     <div class="ld-row">Deficit<b>${b.now.avg != null ? n0(b.now.avg) : "—"}${b.now.tg != null ? `<small>/${n0(b.now.tg)}</small>` : ""}</b></div>${b.now.tg ? bar(Math.max(0, b.now.avg || 0), b.now.tg, b.now.avg != null && b.now.avg >= b.now.tg ? "ok" : "") : ""}
-    <div class="ld-sub">${b.now.settled ? `Daily average this week, hit target ${b.now.hit}/${b.now.settled} days`
+    <div class="ld-sub">${b.now.settled ? `Week avg, hit ${b.now.hit}/${b.now.settled} days`
       : `No full day this week yet${b.prev ? ` | Last week${b.prev.week ? ` (week ${b.prev.week})` : ""} ${n0(b.prev.avg)}${b.prev.tg != null ? `/${n0(b.prev.tg)}` : ""}, hit ${b.prev.hit}/${b.prev.settled} days` : ""}`}</div>
     ${b.waist != null ? `<div class="ld-row">Waist<b>${b.waist}<small> in</small></b></div>
       <div class="ld-sub">${b.waistThis != null && b.waistLast != null
-        ? (Math.abs(b.waistThis - b.waistLast) < 0.05 ? "Same weekly average as last week"
-          : `Weekly average vs last week <span class="${b.waistThis < b.waistLast ? "ld-down" : "ld-up"}">${b.waistThis < b.waistLast ? "down" : "up"} ${f1(Math.abs(b.waistThis - b.waistLast))}</span>`)
+        ? (Math.abs(b.waistThis - b.waistLast) < 0.05 ? "Avg same as last week"
+          : `Avg <span class="${b.waistThis < b.waistLast ? "ld-down" : "ld-up"}">${b.waistThis < b.waistLast ? "down" : "up"} ${f1(Math.abs(b.waistThis - b.waistLast))}</span> vs last week`)
         : b.waistThis != null ? `Weekly average ${f1(b.waistThis)}` : "Not measured this week"}</div>`
       : `<div class="ld-row">Waist<b>—</b></div><div class="ld-sub">Not measured in the last three weeks</div>`}</div>`}
   ${!m ? notYet("Spending", "wide") : m.none ? `<div class="ld-stat wide"><h4>Spending</h4><div class="ld-sub">${esc(m.none)}</div></div>`
     : `<div class="ld-stat wide"><h4><span style="flex:none">Spending</span> <small>${esc(m.note)}</small></h4>
     <div class="ld-row">Everyday this month<b>${usd(m.daily[0])}${m.daily[1] ? `<small>/${usd(m.daily[1])}</small>` : ""}</b></div>${m.daily[1] ? bar(m.daily[0], m.daily[1], m.daily[0] > m.daily[1] ? "warn" : "") : ""}
-    <div class="ld-row">Big expenses this month<b>${usd(m.big)}</b></div>
+    <div class="ld-row">Big buys this month<b>${usd(m.big)}</b></div>
     ${m.bigList.map(x => `<div class="ld-sub">${esc(x[0])}  ${esc(x[1])}  ${usd(x[2])}</div>`).join("")}
-    ${m.cats.length || m.comment.length ? `<details class="ld-fold" data-f="cats"${ST.open.cats ? " open" : ""}><summary>Everyday categories and daily notes</summary><div class="in">
+    ${m.cats.length || m.comment.length ? `<details class="ld-fold" data-f="cats"${ST.open.cats ? " open" : ""}><summary>Categories & notes</summary><div class="in">
       ${m.cats.map(c => `<div class="ld-li"><span>${esc(c[0])}</span><span class="ld-px">${usd(c[1])}</span></div>`).join("")}
       ${m.comment.map(c => `<div class="ld-li"><span><span class="d ld-px">${esc(c[0])}</span>${esc(c[1])}</span></div>`).join("")}
     </div></details>` : ""}</div>`}</div>
