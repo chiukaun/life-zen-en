@@ -31,7 +31,7 @@ Assistant: I lined up your good stretch in February against the last few days.
 
 ▋ Your five suspects, one at a time
 - Climbing too late: the evidence backs it up. In February you always started climbing at 7 PM, and those nights were all good. On 3/2 you climbed until 9 and on 3/8 until 10:30, and both nights were bad. On 3/4 you climbed at 7 like usual, and you slept great
-- Boba and other sweet drinks: the evidence backs it up, but it always came with something else. You had one after 3 PM on 3/1, 3/2, 3/5, and 3/8: three bad nights and one so-so. On 2/19 you had one at 2 PM and slept fine
+- Boba and other sugary drinks: the evidence backs it up, but it always came with something else. You had one after 3 PM on 3/1, 3/2, 3/5, and 3/8: three bad nights and one so-so. On 2/19 you had one at 2 PM and slept fine
 - The cold medicine: not enough evidence. You've only taken it once, last night, and four other things happened the same night: climbing late, eating late, your phone, and our chat. But the label does say it "may cause sleeplessness or a racing heart," and you woke up around 4 with your heart pounding
 - Chatting with me until 12:10: only last night, so not enough evidence. But on 3/1, 3/3, and 3/5, when your daily reflection ran right up to bedtime, you slept so-so, so-so, and badly
 - Work stress: the record that doesn't fit is 3/4. You were just as busy with the launch, but you left on time, climbed at 7, and slept great
@@ -45,7 +45,7 @@ Assistant: I lined up your good stretch in February against the last few days.
 ▋ What you could test tonight
 - Start with the two things you always did in February and kept breaking this week: phone stays in the living room, and last bite before 9 PM
 - Today you're having dinner at 7:30 and you're done for the night once the call wraps at 9, so both are doable
-- Keep taking the cold medicine the way the doctor said, but call the clinic or a pharmacist about the evening packet first
+- Keep taking the cold medicine the way your doctor said, but call their office or ask a pharmacist whether the evening dose could be what's keeping you up
 
 Whether to test it is your call.
 

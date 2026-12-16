@@ -128,7 +128,7 @@ evidence: A (comments), A (multiple people), B
 creator: used to enforce "no more than 5 cards from the same creator"
 ```
 
-Example: the kitchen only has an Instant Pot, an air fryer, and a microwave → any card whose gear is only those three can be planned; doesn't eat spicy food → skip cards with "Tangy-spicy," "Mala," or "Korean spicy" in flavor
+Example: she only cooks with an Instant Pot, an air fryer, and a microwave → any card whose gear is only those three can be planned; doesn't eat spicy food → skip cards with "Tangy-spicy," "Mala," or "Korean spicy" in flavor
 
 ## ▋ Sections below that
 

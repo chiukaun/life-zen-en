@@ -21,7 +21,7 @@ Start date: (the assistant fills this in on setup day)
 - [ ] Is there anything you crave just thinking about it? When do the cravings usually hit? | → [[Food Preferences]]
 - [ ] Do you like spicy food? Bold flavors or more on the mild side? | → [[Food Preferences]]
 - [ ] About how many meals a week do you cook yourself? How much time are you willing to spend cooking? | → [[Nutrition Targets]]
-- [ ] Coffee, tea, sweet drinks: how many a day, and what's your cutoff time? | → [[About Me]] (Life rules, Food)
+- [ ] Coffee, tea, sugary drinks: how many a day, and what's your cutoff time? | → [[About Me]] (Life rules, Food)
 - [ ] Do you drink? Usually at what kind of occasion, and how much? | → [[About Me]] (Life rules, Food)
 - [ ] Where do you buy groceries near home? | → [[About Me]] (Where I live and how I get around)
 

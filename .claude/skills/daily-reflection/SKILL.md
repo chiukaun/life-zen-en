@@ -234,9 +234,9 @@ Here the assistant is more than a mirror: it can pull clues out of the records a
 
 2. Read every file from both stretches and compare them line by line
 	Schedule files: when she left work, worked out, got home
-	Food logs: when she finished her last bite, whether she drank alcohol, when she had caffeine (coffee, tea, sweet drinks), late-night snacks
+	Food logs: when she finished her last bite, whether she drank alcohol, when she had caffeine (coffee, tea, sugary drinks), late-night snacks
 	Journals: what happened that day, when she did the daily reflection and how long it took
-	Spending: totals and categories only (for example, how many sweet drinks this week). Don't read out individual purchases
+	Spending: totals and categories only (for example, how many sugary drinks this week). Don't read out individual purchases
 	Watch: sleep score, recovery score, daily calorie burn
 	Workouts: the Workout Checklist and the time slot in "🏋️ Today's workout" in the schedule file
 
@@ -270,12 +270,12 @@ Here the assistant is more than a mirror: it can pull clues out of the records a
 ⇨ Bad stretch: freewriting from 3/1–3/9 (the nights of 2/28–3/8). Worst was the night of 3/8, watch recovery 22
 ⇨ The five she listed herself
 	Climbing too late: supported. In February she always started climbing at 7 PM, and all those nights were good. On 3/2 she climbed until 9 PM and on 3/8 until 10:30 PM, both bad nights. On 3/4 she climbed at 7 PM as usual, and slept really well
-	Boba and sweet drinks: supported, but tangled up with other things. After 3 PM on 3/1, 3/2, 3/5, and 3/8: three of those four nights were bad (3/1 was so-so). On 2/19 she had one at 2 PM and still slept well
-	Cold medicine: not enough evidence. Only the night of 3/8, and four other things happened that night. The label says it can cause sleeplessness and a racing heart. Suggest calling the clinic or asking a pharmacist whether the evening dose should change
+	Boba and sugary drinks: supported, but tangled up with other things. After 3 PM on 3/1, 3/2, 3/5, and 3/8: three of those four nights were bad (3/1 was so-so). On 2/19 she had one at 2 PM and still slept well
+	Cold medicine: not enough evidence. Only the night of 3/8, and four other things happened that night. The label says it can cause sleeplessness and a racing heart. Suggest calling the doctor's office or asking a pharmacist whether the evening dose should change
 	Chatting with the assistant until 12:10 AM: not enough evidence, only the night of 3/8. But on 3/1, 3/3, and 3/5 the daily reflection ran right up to bedtime, and those nights were so-so, so-so, and bad
 	Work stress: the record that doesn't fit is 3/4. Launch season was just as busy, but she left work on time, climbed at 7 PM, and slept really well
 ⇨ What she didn't list: when she finished her last bite. In February it was always before 9 PM. On 3/2, 3/5, and 3/8 it was after 9:30 PM, and all three nights were bad. On 3/4 she finished at 8:45 PM and slept really well. On 3/8 her phone came into the bedroom and she skipped the bedtime routine; during those ten days in February the phone always stayed in the living room
-⇨ Suggested test for tonight: phone stays in the living room + last bite by 9 PM (the two things she had in February that kept breaking this week). Take the cold medicine as the doctor said, and call the clinic or a pharmacist about the evening dose first
+⇨ Suggested test for tonight: phone stays in the living room + last bite by 9 PM (the two things she had in February that kept breaking this week). Take the cold medicine as the doctor said, and call the doctor's office or a pharmacist about the evening dose first
 
 ## Notes
 

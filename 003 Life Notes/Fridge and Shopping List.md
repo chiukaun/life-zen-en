@@ -1,6 +1,6 @@
 What's at home and what to buy next time both live here. The assistant (diet coach) updates it every time I shop, cook, or finish something.
 
-Send the assistant a photo of the fridge and the pantry shelf, and it'll log everything in one go. Meal plans and shopping lists work off this note: fresh stuff gets bought one or two days at a time, for one person, no stockpiling. Keep two or three kinds of frozen protein on hand and that's it (it's a mini fridge, and that's all the freezer fits).
+Send the assistant a photo of the fridge and the pantry shelf, and it'll log everything in one go. Meal plans and shopping lists work off this note: fresh stuff gets bought one or two days at a time, for one person, no stockpiling. Keep two or three kinds of frozen protein on hand and that's it (it's an apartment-size fridge, and that's all the freezer fits).
 
 (Right now this is the fridge of the sample persona, Hannah Brooks.)
 

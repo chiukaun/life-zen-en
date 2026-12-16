@@ -45,7 +45,7 @@ What Hannah wrote in her 3/7 freewriting: "Monday and Friday were both like that
 Starting 3/9, test two things first. I did both all through February, and both kept breaking this week:
 Phone charges in the living room. Last bite by 9 PM.
 
-Take the cold medicine the way the doctor said. Call the clinic or ask a pharmacist about the evening dose first.
+Take the cold medicine the way the doctor said. Call the doctor's office or ask a pharmacist about the evening dose first.
 
 The rules from the 3/7 review stay: daily reflection happens on the train home, not right before bed. No caffeine after 3 PM. On late-work days, only one thing in the evening.
 

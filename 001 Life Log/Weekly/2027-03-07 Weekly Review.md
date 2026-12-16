@@ -31,7 +31,7 @@ Sun 3/7, 4–6 PM, at the cafe near home, ordered a rooibos tea. This week's fil
 
 ⇨ Food: logged 7 days, hit 3 (3/3, 3/4, 3/7), average calorie deficit about 63 cal (target 300)
 	Waist average for the week: about 32.3 in (measured 6 days)
-	Sweet drinks: 9, about 3,090 cal total (the diet-coach's estimate)
+	Sugary drinks: 9, about 3,090 cal total (the diet-coach's estimate)
 
 ▋ Sleep (Road Map this week: climbing at 7 PM, bedtime routine every night)
 
@@ -89,7 +89,7 @@ From the first line of each morning's freewriting, which is about the night befo
 
 ⇨ Everyday spending this week: $519.46 (including the $95 climbing pass). On top of that, $300 went into the travel fund first thing
 
-⇨ Sweet drinks: 9, $58.50. [[Spending Principles]] says two a week at most
+⇨ Sugary drinks: 9, $58.50. [[Spending Principles]] says two a week at most
 	3 of them were after 3 PM: 3/1, 3/2, 3/5
 	Those three nights: 3/1 so-so, 3/2 bad, 3/5 bad. Two of three were bad nights
 	Hannah decided: "no caffeine after 3 PM" goes into the life rules. The two-a-week rule stays as is; look at it again next week

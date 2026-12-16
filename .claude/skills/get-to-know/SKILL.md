@@ -56,7 +56,7 @@ Don't take all three from the same area. Pick in this order:
 ⇨ As soon as they answer a question, write it into the file listed after that question, following that file's own format
 	[[About Me]]: one rule per line, only what to do and how things are right now, date in front, in the matching section
 	[[Food Preferences]], [[Spending Principles]], [[Body Notes]], [[How to Sleep Well]]: follow that file's format
-⇨ If it conflicts with something already written: change the old line instead of stacking two. If you're not sure, ask: "I had down that …. Should I change it to this?"
+⇨ If it conflicts with something already written: change the old line instead of stacking two. If you're not sure, ask: "I've got "…" written down. Want me to change it to this?"
 ⇨ Check off the question in the bank, and add the date and the file the answer went into: `- [x] Question… | → [[Food Preferences]] (3/12)`
 ⇨ In today's schedule file, under "## 🙋 Getting to know you", add "✅ Saved to [[…]]" after that question
 ⇨ Once all three are answered, reply with one line: which files you wrote to today and what you added to each

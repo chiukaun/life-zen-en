@@ -29,7 +29,7 @@ These are the assistant's rules for handling sensitive data like money and perso
 
 💸 Itemized purchases live only in the spending file. Everywhere else gets totals only
 	✓  Right: `005 Spending/Spending YYYY-MM.md` holds every purchase and the daily notes
-	✓  Right: `003 Life Notes/Spending Principles.md`, the week files, and the weekly reviews only hold totals (this week's total, totals by category, how many sweet drinks) plus "what and how much" for one-time big expenses
+	✓  Right: `003 Life Notes/Spending Principles.md`, the week files, and the weekly reviews only hold totals (this week's total, totals by category, how many sugary drinks) plus "what and how much" for one-time big expenses
 	✗  Wrong: writing dollar amounts in the schedule file, food log, journal, or freewriting (in "Chipotle bowl for lunch, $14", the 14 only goes in the spending file)
 	✗  Wrong: copying itemized purchases into a week file or a weekly review
 	📋 Applies to: every conversation

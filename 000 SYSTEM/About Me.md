@@ -42,7 +42,7 @@ During each daily reflection, pull one line from that morning's freewriting: how
 
 ## Where I live and how I get around
 
-- Home: Logan Square, Chicago. Rents a studio. Has a cat named Pickles. Tiny kitchenette: Instant Pot, air fryer, microwave, mini fridge. No stove
+- Home: Logan Square, Chicago. Rents a studio. Has a cat named Pickles. Small kitchen with an apartment-size fridge. Has a stove but doesn't want to stand over it after work, so she cooks with an Instant Pot, an air fryer, and a microwave
 - Office: in the Loop, near the Clark/Lake stop. Commute: Blue Line from the California stop near home, about 20 minutes. Takes the train in the rain too
 - Gets around in her car (a used Honda Civic). Doesn't drive to the office (parking downtown is a nightmare)
 - Climbing gym: about 12 minutes on a Divvy bike from the office after work; about a 10-minute drive from home
@@ -68,7 +68,7 @@ During each daily reflection, pull one line from that morning's freewriting: how
 ▋ Food
 - 3/2: Before climbing, eat half of dinner. After climbing, have a Fairlife protein shake. Don't go hungry. Last bite by 9 PM
 - 3/7: No caffeine after 3 PM (that includes coffee and tea drinks like Frappuccinos, chai lattes, and milk tea boba)
-- Two sweet drinks a week, max ([[Spending Principles]])
+- Two sugary drinks a week, max ([[Spending Principles]])
 - One coffee a day, in the morning
 - On Sunday, figure out dinners for Mon–Wed. Grocery run Sunday late afternoon
 
@@ -107,7 +107,7 @@ When Hannah fixes a schedule: compare what you planned with what she changed, an
 6. Every place gets a Google Maps directions link. Give one specific place, not a list for Hannah to pick from
 7. Anything with business hours: follow the "Errands" rules above and schedule the earliest window that fits the route
 8. Anything involving other people: think about their side of it, following the social rules above. Ask "Have you confirmed the time and place with them?"
-9. Check against the life rules above: the last hour before bed, dinner time, sweet drinks, climbing times, when the daily reflection happens
+9. Check against the life rules above: the last hour before bed, dinner time, sugary drinks, climbing times, when the daily reflection happens
 10. Every item under "✅ To do" gets a time slot under "🗓️ Schedule", with the start time at the front. If something doesn't fit, tell Hannah
 11. Keep each schedule line to a short title. Move the details to an indented line underneath
 

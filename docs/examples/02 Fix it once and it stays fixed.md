@@ -23,7 +23,7 @@ The assistant dealt with the problem first, then went back to figure out where i
 	- When something earlier in the day changes, recheck every later item with business hours to see if it can move earlier
 - Write it into the schedule file: added a "🔧 Adjusted:" line under that item explaining what happened, what it changed to, and which rule it added
 
-Assistant: Moved the contract to tomorrow at 12:30 on your lunch break, at the post office near work. It's already on tomorrow's schedule. This one was my fault: I didn't check their hours, and I cut it to the last minute. I added two rules to About Me, so from now on anything with business hours gets the earliest slot that's on your way.
+Assistant: Moved the contract to tomorrow at 12:30 on your lunch break, at the post office near work. It's already on tomorrow's schedule. This one was my fault: I didn't check their hours, and I cut it way too close. I added two rules to About Me, so from now on anything with business hours gets the earliest slot that's on your way.
 
 At 12:30 the next day, the contract went out.
 

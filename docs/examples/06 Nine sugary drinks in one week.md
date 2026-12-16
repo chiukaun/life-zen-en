@@ -1,4 +1,4 @@
-# Nine sweet drinks in one week
+# Nine sugary drinks in one week
 
 This is the Sunday review that Hannah, the sample persona, did on March 7, 2027.
 
@@ -14,7 +14,7 @@ When the review got to the money part, the assistant followed the bookkeeper ski
 
 Assistant: Everyday spending this week came to $519, including your $95 climbing membership. You also set aside $300 for the travel fund.
 
-Assistant: One thing that touches on your principles: 9 sweet drinks this week, about $58. Your [[Spending Principles]] say two a week, max.
+Assistant: One thing that bumps up against your spending rules: 9 sugary drinks this week, about $58. Your [[Spending Principles]] say two a week, max.
 
 Then the assistant put three things side by side, with no commentary:
 

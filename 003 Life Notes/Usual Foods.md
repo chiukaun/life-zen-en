@@ -49,7 +49,7 @@ Rule: anything I've photographed once and eaten once goes in here. After that, I
 | Portillo's: two Chicago-style hot dogs (fries not included; regular fries are about 350 cal, 5 g) | One order | 560 | 22 |
 | Cup of ramen from the corner store | One cup | 290 | 6 |
 
-## Sweet drinks (large size, est.)
+## Sugary drinks (large size, est.)
 
 Each step down in sweetness saves about 40–60 cal. A serving of boba is about 200 cal. Black tea, green tea, oolong, milk tea, matcha, and anything with coffee have caffeine. Winter melon, lemonade, plain milk (no tea), and fruit slushes don't.
 

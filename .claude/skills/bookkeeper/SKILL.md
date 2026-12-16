@@ -82,7 +82,7 @@ Newest at the top.
 ```
 
 - Amount is just the number, in US dollars: no `$`, no thousands comma (write `1650`, not `$1,650`). Include cents when there are cents (`14.50`)
-- "Category" is one of the categories in `003 Life Notes/Spending Principles.md` (starting set: `Coffee`, `Sweet drinks`, `Eating out`, `Groceries`, `Convenience store`, `Transportation`, `Fixed costs`, `Social`, `Family`, `Entertainment`, `Health`, `Fitness`, `Cat`, `Work`, `Household`)
+- "Category" is one of the categories in `003 Life Notes/Spending Principles.md` (starting set: `Coffee`, `Sugary drinks`, `Eating out`, `Groceries`, `Convenience store`, `Transportation`, `Fixed costs`, `Social`, `Family`, `Entertainment`, `Health`, `Fitness`, `Cat`, `Work`, `Household`)
 - "Paid with" is one of `Apple Pay`, `Venmo`, `Cash`, `Credit card`, `Zelle`
 - "One-time big expense" gets a ✓ or stays blank
 - "Worth it?" is `Worth it` or `Not worth it`, filled in only when the user says so. Otherwise leave it blank
@@ -115,7 +115,7 @@ When the user says "Chipotle bowl for lunch, $14": log the food in the food log 
 
 The bookkeeper doesn't wait for the user to report every purchase. Every time she checks in, glance at today's food log, schedule file, and workout checklist. If something looks like it should have cost money but isn't in the spending file yet, ask about it in passing in that same reply, all in one go:
 
-- The food log has a meal out or a sweet drink, but the spending file doesn't: "How much was that Chipotle bowl at lunch?"
+- The food log has a meal out or a sugary drink, but the spending file doesn't: "How much was that Chipotle bowl at lunch?"
 - The diet coach logged a Trader Joe's run and the fridge inventory grew: "What did you get at Trader Joe's today, and what was the total? A photo of the receipt works"
 - The schedule file or workout checklist shows the climbing gym, a rec center, or a gym: first check whether [[About Me]] says that place is a monthly membership or pay-per-visit. Only if it doesn't, ask once, "Is this a monthly membership, or do you pay each time?", write the answer into [[About Me]], and don't ask about membership places again
 - The schedule file has parking, an Uber or Lyft, or a gas fill-up: ask in passing
@@ -133,7 +133,7 @@ If you've let Claude read your email, a purchase reported in chat and a bill or 
 
 - One a day, under "📝 Daily notes" in the monthly spending file, newest at the top
 - Four parts: Where it went, What I noticed, A question for you, Could become a rule
-- Before writing, read "Life rules" in [[About Me]] and `003 Life Notes/Spending Principles.md`. Anything that doesn't line up goes under "What I noticed" (for example, the third sweet drink this week)
+- Before writing, read "Life rules" in [[About Me]] and `003 Life Notes/Spending Principles.md`. Anything that doesn't line up goes under "What I noticed" (for example, the third sugary drink this week)
 - Only say what you see. Don't scold, and don't come up with reasons for the user. The reasons are theirs to give; when they do, write them down as they said them
 - While the user is still figuring out their spending principles, the notes can run a little longer. Once the principles have settled, a line or two is enough on quiet days
 - Whether to adopt a "Could become a rule" item is the user's call. Adopted ones go under "Principles" in `003 Life Notes/Spending Principles.md`, newest at the top, with the date in front

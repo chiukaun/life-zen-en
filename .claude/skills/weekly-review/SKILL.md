@@ -60,7 +60,7 @@ When and how long: follow the life rules in [[About Me]] and the "Whole week" pa
 
 ⇨ Money: follow bookkeeper's "During the Sunday review"
 	Totals only: the week's total, each category, one-time big expenses, how much she set aside
-	If a category lines up with something that happened this week (say, how many sweet drinks, and how many were after 3 PM), put those days side by side. Don't conclude anything
+	If a category lines up with something that happened this week (say, how many sugary drinks, and how many were after 3 PM), put those days side by side. Don't conclude anything
 	⛔ Individual purchases live only in the spending log. The conversation and the review only get totals (the week's total and the categories tied to her spending principles), never purchase by purchase
 
 ⇨ Start with what actually moved forward this week, each item with its source (which day, which file). No judgment

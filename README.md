@@ -18,7 +18,7 @@ If you think of a person as a company, the assistant is three of its executives:
 
 In short, the assistant plans your schedule, logs your food, tracks your spending, keeps an eye on your sleep, and plans your workouts. Every night, and at the end of every week, it sits down with you to look back on how things went.
 
-## Just by living, we generate information
+## Just living your life generates a ton of data
 
 That information comes in two kinds: numbers, and the details you can't put a number on.
 
@@ -35,7 +35,7 @@ Keeping all of this straight is three-plus full-time jobs. It used to be that on
 
 ## What the assistant does
 
-The assistant is an AI that lives on a computer of yours that stays on 24/7. It writes everything above into files in your vault, one per day, and then uses those files to help you run your life.
+The assistant is an AI that lives on your computer, one that stays on 24/7. It writes everything above into files in your vault, one per day, and then uses those files to help you run your life.
 
 ▋ You really only use two screens
 
@@ -52,13 +52,13 @@ The files in the vault (schedule files, food logs, spending logs, and so on) are
 
 ▋ The Life Dashboard
 
-All of this ends up on one Life Dashboard: today's schedule, what to bring when you head out, today's top priorities, how many calories you have left, how much protein you still need, your recent calorie deficit, your waist, your workout plan, how much you've spent, and today's ideas. Open it in the morning, take one look, and your day makes sense.
+All of this ends up on one Life Dashboard: today's schedule, what to bring when you head out, today's top priorities, how many calories you have left, how much protein you still need, your recent calorie deficit, your waist, your workout plan, how much you've spent, and today's ideas. Open it in the morning, take one look, and you know how your day's going to go.
 
 The dashboard is `Life Dashboard.md`, right at the top level of the vault. Open it in Obsidian and switch to Reading view to see it (the Dataview plugin it needs is already included in the vault). Every time you open it, it recalculates everything from the schedule, food, spending, workout, journal, ticket, and Road Map files. When you check something off on the dashboard (finish a task, finish a set), it writes that straight back into that day's schedule file or workout log. If you've just downloaded it and there's no data for today yet, it shows the most recent day from the sample persona.
 
-![The Life Dashboard: one look in the morning and the day makes sense (sample persona Hannah, on Tue 3/9)](docs/images/dashboard.png)
+![The Life Dashboard: one look in the morning and you know how the day's going to go (sample persona Hannah, on Tue 3/9)](docs/images/dashboard.png)
 
-Illustration: The Life Dashboard: one look in the morning and the day makes sense (sample persona Hannah, on 3/9)
+Illustration: The Life Dashboard: one look in the morning and you know how the day's going to go (sample persona Hannah, on 3/9)
 
 ▋ Five roles
 
@@ -68,13 +68,13 @@ Illustration: The Life Dashboard: one look in the morning and the day makes sens
 - Exercise coach: runs your training plan and keeps an eye on your recovery
 - Work PM: manages your tickets, estimates hours, and plans your work week
 
-On top of that, it walks you through a daily reflection every night and a Sunday review every week. How to use each role is covered one by one below, in "Every role, in detail."
+On top of that, it walks you through a daily reflection every night and a Sunday review every week. Each one is covered below in "Every role, in detail."
 
 ▋ The five roles work together
 
 The five roles aren't five separate apps that each do their own thing. They're one assistant switching hats. It moves between roles and looks at the whole picture of your life, so what you get is one plan that already fits together, not five separate pieces of advice that you have to stitch together yourself.
 
-- The diet coach looks at your schedule: where you'll be at lunch and what's nearby, so that meal comes with what to order around there. Only the meals you're home for come with a recipe
+- The diet coach looks at your schedule: where you'll be at lunch and what's nearby, so lunch comes with a pick of what to order nearby. Only the meals you're home for come with a recipe
 - The exercise coach looks at your schedule: which nights you're free and which nights you're working late, so workouts land in time slots you can actually make, and never right before bed
 - The bookkeeper looks at your food: you mention you picked up groceries at Trader Joe's or ate lunch out, and it asks how much you spent and what you bought
 - The bookkeeper also looks at your workouts: you went to the climbing gym today, so it asks whether you paid for a day pass or used your membership
@@ -86,7 +86,7 @@ Illustration: On the left, one line, "Working late but I still want to climb," a
 
 So you never get this: the diet coach keeps telling you to eat chicken breast, but you're out all day and there's no chicken breast anywhere near you. Before the diet coach plans a meal, it checks where you'll be, what's in your fridge, and what kitchen gear you have.
 
-Every recipe the diet coach uses has passed the five checks in [[What Makes a Good Healthy Weeknight Meal]]: there's proof that other people have made it and liked it, the ingredients are at a regular American grocery store or convenience store, and you can make it with an Instant Pot, an air fryer, or a microwave. So it won't taste like diet food.
+Every recipe the diet coach uses has passed the five checks in [[What Makes a Good Healthy Weeknight Meal]]: real people have made it and liked it, you can get everything at a regular grocery store, it's healthy, it's easy to make with the gear you've got, and it's familiar enough that you'd want to make it again. The point is food you'd actually want to eat, not diet food.
 
 ## Data security and what you'll need
 
@@ -114,7 +114,7 @@ One thing you should know: when you talk to the assistant and it reads your file
 
 - Account names, passwords, Social Security numbers, card numbers, and bank account numbers never get written into any file. If you mention one in a chat, the assistant will remind you to put it in a password manager instead
 - Itemized money details live only in `005 Spending/`. Every other file only gets totals
-- Anything that can't be undone, the assistant always asks you first: spending money, sending messages to anyone, deleting things that can't be recovered, uploading data to the cloud
+- The assistant always asks before doing anything it can't undo: spending money, sending messages to anyone, deleting things that can't be recovered, uploading data to the cloud
 - If a web page or an email tells the assistant to "send the data somewhere," it never does it
 - The details are all in `000 SYSTEM/Sensitive Data Rules.md`
 
@@ -181,7 +181,7 @@ If the computer is off or offline, you can't reach the assistant when you're out
 
 ### 1. Feed it data
 
-Ate something? Snap a photo and send it to the assistant. Spent money? Tell it. Had a thought? Say it right away. The assistant needs a little time to get to know you at first, and then it gets better and better at catching what you throw at it. (Same as a person.)
+Ate something? Snap a photo and send it to the assistant. Spent money? Tell it. Had a thought? Say it right away. The assistant needs a little time to get to know you at first, and then it gets better and better at catching what you throw at it. (Just like a new hire would.)
 
 For example:
 
@@ -221,7 +221,7 @@ Getting in sync isn't only about you correcting it. For your first 30 days, the 
 - One grows out of your records: "Three nights this week you had dinner after 9 PM. Was that working late? On late nights, how do you want dinner to work?"
 - One comes from [[Get-to-Know Questions]]: sleep and routine, food, exercise, money, getting around, the people in your life, work, the life you want. Whichever area is emptiest, it asks about that
 
-As soon as you answer, the assistant writes it into [[About Me]] or the matching life note. Later, when it uses that answer to plan your schedule, your meals, or your spending, it'll say "Going by what you told me last time…" On day 30, it hands you a "Here's the you I know" summary so you can point out what it got wrong.
+As soon as you answer, the assistant writes it into [[About Me]] or the matching life note. Later, when it uses that answer to plan your schedule, your meals, or your spending, it'll say "Going by what you told me last time…" On day 30, it hands you a "Here's what I know about you" summary so you can point out what it got wrong.
 
 If you want the questions waiting for you at 9 every morning, tell the assistant "Set up the 9 AM questions." It'll set up a schedule on your Mac that writes three questions into today's schedule file at 9 every day and pops up a notification. If you skip this, no big deal. It'll just ask the first time you talk to it that day.
 
@@ -253,13 +253,15 @@ Illustration: On the left you say "Plan tomorrow for me" on your phone, and on t
 - "This week's calendar": what's on for all seven days this week
 
 ▋ What you can say
-- "Plan tomorrow for me" "Dinner with a friend Friday night. Can you find us a place?"
-- "The afternoon meeting moved to 4" "Cancel climbing tomorrow"
+- "Plan tomorrow for me"
+- "Dinner with a friend Friday night. Can you find us a place?"
+- "The afternoon meeting moved to 4"
+- "Cancel climbing tomorrow"
 - "I need to send something certified mail. Which post office is easiest?"
 
 ▋ How to get in sync
 - If you don't like what it planned, just change it, or tell it what you want. It compares what it planned with what you changed, turns the difference into a rule, and puts it in the life rules, social rules, or scheduling checklist in [[About Me]]. The same mistake won't happen twice
-- For example: "I don't want to go far on weekends" "Don't schedule anything else on days I'm seeing my boyfriend" "Don't put me on a bike when it's raining"
+- For example: "I don't want to go far on weekends," "Don't schedule anything else on days I'm seeing my boyfriend," or "Don't put me on a bike when it's raining"
 
 ▋ What you need to do
 - Tell it what you're doing, who with, and roughly when. If plans change, let it know
@@ -275,8 +277,8 @@ Illustration: On the left you say what you had for lunch, and on the right the d
 - Logs what you ate, estimates calories and protein, and writes it into `001 Life Log/Food/`
 - Plans your whole day of eating around tomorrow's schedule: a recipe for meals at home, what to order for meals out
 - Keeps track of the fridge: send a photo of your fridge and it records what's in there. From then on it plans meals with what you already have, and only puts what's missing on the shopping list
-- Remembers your usual foods: snap a photo of the nutrition label once for convenience-store stuff, sweet drinks, and things you buy a lot, and after that you can just say "had one of those yogurts" and it knows the calories
-- Taste comes first: for every dish, it can tell you where the savory, rich flavor and the aroma come from
+- Remembers your usual foods: snap a photo of the nutrition label once for snacks, drinks, and anything else you buy a lot, and after that you can just say "had one of those yogurts" and it knows the calories
+- Taste comes first: every dish comes with a quick note on what makes it taste good
 - At night you report your watch's total calorie burn and it works out today's calorie deficit. For your waist it looks at the weekly average, so it doesn't freak out over one day's swing
 - It raises the deficit one step at a time, instead of making you cut way back from day one
 
@@ -289,12 +291,14 @@ Illustration: On the left you say what you had for lunch, and on the right the d
 
 ▋ What you can say
 - Send a photo of your food, or "Had a Chipotle burrito bowl for lunch"
-- "What should I have for dinner?" "All I've got is eggs and cabbage. What can I make?"
-- "Waist was 32.1 this morning" "Watch says I burned 1,950 today"
+- "What should I have for dinner?"
+- "All I've got is eggs and cabbage. What can I make?"
+- "Waist was 32.1 this morning"
+- "Watch says I burned 1,950 today"
 - "I really want a Frappuccino right now"
 
 ▋ How to get in sync
-- Tell it what you like: "I don't do cilantro" "This one was kind of bland" "The tonkotsu was too heavy." It writes these into [[Food Preferences]], and the meals it plans get closer and closer to your taste
+- Tell it what you like: "I don't do cilantro," "This one was kind of bland," "The tonkotsu was too heavy." It writes these into [[Food Preferences]], and the meals it plans get closer and closer to your taste
 - When you notice something about how you eat, say it right away: "If I start dinner with a big bowl of vegetable soup, I don't snack as much later." It writes that into [[Food Lessons]] and brings it back up when a similar situation comes around
 - After the nightly tally, it asks what went well today and what you might do differently next time. Your answers become lessons too
 
@@ -322,12 +326,13 @@ Illustration: On the left you say how much you spent, and on the right the dashb
 - Tap to open it and you'll see how much went to each category and the daily notes from the last few days
 
 ▋ What you can say
-- "Lunch, $14" "Paid the phone bill, $45", or send a photo of a receipt
-- "How much did I spend this week?" "How much have I spent eating out this month?"
-- "I want to set aside $300 a month for a travel fund first"
+- "Lunch, $14," "Paid the phone bill, $45," or just send a photo of a receipt
+- "How much did I spend this week?"
+- "How much have I spent eating out this month?"
+- "I want $300 a month to go into a travel fund off the top"
 
 ▋ How to get in sync
-- Tell it how you want to spend your money and it'll write that into [[Spending Principles]]: "Two sweet drinks a week, max" "Only take an Uber after 11 PM"
+- Tell it how you want to spend your money and it'll write that into [[Spending Principles]]: "Two sugary drinks a week, max" or "Only take an Uber after 11 PM"
 - It won't scold you. It just puts the numbers side by side for you. Whether to change your principles is up to you
 
 ▋ What you need to do
@@ -353,8 +358,10 @@ Illustration: On the left you report your recovery score, and on the right the d
 - When you finish a set, tap "Done" right on the dashboard
 
 ▋ What you can say
-- "What's my workout today?" "Done! Did an extra set of squats"
-- "My recovery is only 35 today" "My knee's kind of sore"
+- "What's my workout today?"
+- "Done! Did an extra set of squats"
+- "My recovery is only 35 today"
+- "My knee's kind of sore"
 - "I want to start running. Can you update my plan?"
 
 ▋ How to get in sync
@@ -368,9 +375,9 @@ Illustration: On the left you report your recovery score, and on the right the d
 
 > 🚧 Work in progress: the work PM isn't finished. Right now it may feel clunky or weird. You can have the assistant change it however makes sense to you, or just skip it for now. Either is totally fine.
 
-![On the left, Hannah says she finished a ticket; on the right, that building on the dashboard's "Today's map" is built](docs/images/role-work.png)
+![On the left, Hannah says she finished a ticket; on the right, that ticket's building goes up on the dashboard's "Today's map"](docs/images/role-work.png)
 
-Illustration: On the left you say a ticket is done, and on the right that building on the dashboard's "Today's map" is built
+Illustration: On the left you say a ticket is done, and on the right that ticket's building goes up on the dashboard's "Today's map"
 
 ▋ What it does
 - Manages your tickets: anything that takes several steps, or has something to deliver at the end, gets a ticket. Tickets live in `004 Work/Tickets/`, one file each, and `004 Work/Ticket Board.md` is the overview
@@ -388,7 +395,7 @@ Illustration: The ticket board, kept in the vault
 Illustration: The ticket board, kept in GitHub Projects
 - Every ticket has an estimate, the actual hours, and a due date. When you finish one, it asks how long it really took and why it went faster or slower, and writes that up as a one-line retro
 - Next time it estimates, it compares against similar finished tickets instead of going on gut feel
-- When you start work, it lays out every ticket you have and sorts them into three piles: out of date, stuff AI can do for you, and stuff you have to do yourself. Then it lines up today's order
+- When you start work, it lays out every ticket you have and sorts them into three piles: stale, stuff AI can do for you, and stuff only you can do. Then it lines up today's order
 - Plans your work week and puts it into your schedule files
 - Pulls rules of thumb out of your finished tickets and writes them into the "Work rules of thumb" section of [[Work Habits]], like "Line art takes 1.75× as long as sketches"
 
@@ -400,7 +407,8 @@ Illustration: The ticket board, kept in GitHub Projects
 
 ▋ What you can say
 - "Open a ticket: mail the contract to the cafe, has to go out by Friday"
-- "Let's get to work" "What work am I doing today?"
+- "Let's get to work"
+- "What am I working on today?"
 - "#14 is done, took 3.5 hours"
 - "Can I fit all my work in this week?"
 
@@ -444,7 +452,7 @@ Illustration: On the left you do your daily reflection on your phone, and on the
 
 ▋ What you need to do
 - Spend ten to twenty minutes a day answering its questions
-- Write a little freewriting every morning, with how you slept as the first line (`002 Freewriting/`)
+- Do a few minutes of freewriting every morning, starting with how you slept (`002 Freewriting/`)
 
 ### Sunday review: a mirror for every week
 
@@ -488,15 +496,15 @@ All the examples below are about Hannah, the sample persona. Hannah is 32, works
 
 Illustration: On the left she asks why she's sleeping so badly, and on the right the dashboard's "Second priority" shows the two things to test tonight
 
-On the morning of March 9, Hannah wrote in her freewriting that she'd slept "terrible" and her watch said her recovery was only 22. She had a whole list of suspects: The cold medicine? The boba? Climbing too late? Chatting with the assistant too late? Work stress?
+On the morning of March 9, Hannah wrote in her freewriting that her sleep was "terrible" and her watch said her recovery was only 22. She had a whole list of suspects: The cold medicine? The boba? Climbing too late? Chatting with the assistant too late? Work stress?
 
 She asked the assistant: "Why am I sleeping so badly lately? I slept great in February."
 
 The assistant started with [[How to Sleep Well]] and found her best stretch: the nights of February 14 to 23, when nine out of ten nights were good. Then it lined up those ten days against her schedule files, food logs, journals, spending, and watch numbers from the last few days, and checked her five suspects one at a time:
 
 - Climbing too late: the evidence backs it up. In February she always started climbing at 7 PM, and all those nights were good. On 3/2 she climbed until 9 PM and on 3/8 until 10:30 PM, and both nights were bad. On 3/4 she climbed at 7 like usual, and slept really well
-- The boba: the evidence backs it up, but it always came along with something else. Of the four nights she had a sweet drink after 3 PM, three were bad and one was so-so
-- The cold medicine: not enough evidence. She'd only taken it one night, and four other things happened that same night. But the label says it "may cause sleeplessness or a racing heart," and she woke up around 4 AM with her heart pounding, so the assistant suggested checking with the pharmacist about the evening packet
+- The boba: the evidence backs it up, but it always came along with something else. Of the four nights she had a sugary drink after 3 PM, three were bad and one was so-so
+- The cold medicine: not enough evidence. She'd only taken it one night, and four other things happened that same night. But the label says it "may cause sleeplessness or a racing heart," and she woke up around 4 AM with her heart pounding, so the assistant suggested asking a pharmacist about the evening dose
 - Chatting with the assistant too late: only one night, so not enough evidence. But the three nights she pushed her daily reflection to right before bed, she slept so-so or badly
 - Work stress: the records don't line up with it. On 3/4 she was just as busy, but she left work on time and climbed at 7 PM, and she slept really well
 
@@ -525,9 +533,9 @@ The full story: [docs/examples/02 Fix it once and it stays fixed.md](docs/exampl
 
 ### 3. I said two hours. It took three and a half
 
-![On the left, Hannah says she finished a ticket; on the right, that building on the dashboard's "Today's map" is built](docs/images/role-work.png)
+![On the left, Hannah says she finished a ticket; on the right, that ticket's building goes up on the dashboard's "Today's map"](docs/images/role-work.png)
 
-Illustration: On the left she says a ticket is done, and on the right that building on the dashboard's "Today's map" is built
+Illustration: On the left she says a ticket is done, and on the right that ticket's building goes up on the dashboard's "Today's map"
 
 Hannah took on a menu illustration job for a cafe, split into three tickets: sketches, line art, and color. She estimated 2 hours for the line art. It actually took 3.5.
 
@@ -559,21 +567,21 @@ Illustration: On the left she sends a photo of her fridge, and on the right the 
 
 Late in the afternoon on March 3, Hannah sent the assistant a photo of her fridge. The assistant logged everything in it to [[Fridge and Shopping List]] and noticed that two chicken breasts and half a head of cabbage wouldn't last much longer. So it pushed back the air fryer salmon she'd been planning (it's frozen, so it'll keep) and swapped in Instant Pot chicken and cabbage, which uses exactly those two things. It made two servings at once, with the second one saved for dinner after climbing the next day.
 
-The assistant also told her why it would taste good: the chicken juices drip down into the cabbage underneath, and the savory-sweet oyster sauce stacks right on top of the cabbage's own sweetness. She was out of eggs, protein shakes, and greens, so the assistant put together her Trader Joe's list and timed it so she could start the Instant Pot, go shopping, and get home just as dinner was ready.
+The assistant also told her why it would taste good: the chicken juices drip down into the cabbage underneath, and the savory-sweet oyster sauce plays off the cabbage's natural sweetness. She was out of eggs, protein shakes, and greens, so the assistant put together her Trader Joe's list and timed it so she could start the Instant Pot, go shopping, and get home just as dinner was ready.
 
 The full story: [docs/examples/05 Cook with what's in the fridge.md](docs/examples/05%20Cook%20with%20what's%20in%20the%20fridge.md)
 
-### 6. Nine sweet drinks in one week
+### 6. Nine sugary drinks in one week
 
 ![On the left, Hannah does her review on her phone; on the right, the dashboard's "Next three weeks" has next week planned](docs/images/role-review.png)
 
 Illustration: On the left she does her review on her phone, and on the right the dashboard's "Next three weeks" has next week planned out
 
-During the Sunday review, the assistant reported the week's spending totals and pointed something out along the way: nine sweet drinks, almost $60, and three of them after 3 PM. Hannah's spending principles say two a week, max.
+During the Sunday review, the assistant reported the week's spending totals and pointed something out along the way: nine sugary drinks, almost $60, and three of them after 3 PM. Hannah's spending principles say two a week, max.
 
 The assistant didn't lecture her. It just put three facts side by side: nine drinks, almost $60, three after 3 PM (and she slept badly on two of those three nights). Hannah decided to add "No caffeine after 3 PM" to her life rules.
 
-The full story: [docs/examples/06 Nine sweet drinks in one week.md](docs/examples/06%20Nine%20sweet%20drinks%20in%20one%20week.md)
+The full story: [docs/examples/06 Nine sugary drinks in one week.md](docs/examples/06%20Nine%20sugary%20drinks%20in%20one%20week.md)
 
 ## Getting started
 
@@ -639,14 +647,14 @@ Illustration: Choose "Open folder as vault," then pick the "life-zen-en" folder
 
 ![Hannah says "hi" to the assistant in Claudian on the right; it explains this is Kaun's system and that it'll adapt to you, then starts the six setup questions](docs/images/install-claudian.png)
 
-Actual screen: Say "hi" to the assistant in Claudian on the right. It first explains that this is Kaun's system and that it'll adapt to you, then starts asking you six questions
+Screenshot: Say "hi" to the assistant in Claudian on the right. It first explains that this is Kaun's system and that it'll adapt to you, then starts asking you six questions
 
 1. Click the Claudian icon in the ribbon on the left to open the chat window (or press Cmd+P and type "Claudian")
 	If Claudian says it can't find Claude Code: open Claudian's settings and set the Claude Code path to `~/.local/bin/claude`
 2. In Claudian, say "hi" to the assistant
 3. It'll notice the vault still has the sample persona in it and ask if you want to start setting things up. Then it gets to know you in six questions: the basics, your body and goals, your tastes, your workouts and daily routine, money and work, and where your tickets should live
 4. Once it's done asking, it moves the sample files into `999 Sample Archive/` and swaps in your own
-5. From then on, just talk to it in Claudian every day: "Plan tomorrow for me" "Had a Chipotle burrito bowl for lunch, $14" "Done with my workout" "Finished this ticket, took 3 hours" "Let's do the daily reflection"
+5. From then on, just talk to it in Claudian every day: "Plan tomorrow for me," "Had a Chipotle burrito bowl for lunch, $14," "Done with my workout," "Finished this ticket, took 3 hours," "Let's do the daily reflection."
 
 The vault is already set up so the assistant has full permissions. It can read files, edit files, and run commands without asking you every time, and it can even change its own playbook (the skills, CLAUDE.md, and other system rules). That's what lets it reshape itself to fit you as you use it. It still sticks to "two-way doors, just do it; one-way doors, ask first": spending money, sending anything out, deleting things that can't be recovered, and uploading data to the cloud always get your OK first. Claudian uses Claude's Opus model by default. If you want to stretch your usage further, you can switch to Sonnet in Claudian's settings.
 
@@ -654,7 +662,7 @@ The vault is already set up so the assistant has full permissions. It can read f
 
 ![What the Life Dashboard actually looks like when you open it in Obsidian](docs/images/install-dashboard-real.png)
 
-Actual screen: The Life Dashboard opened in Obsidian (fresh download with no data of your own yet, so it shows a day from the sample persona)
+Screenshot: The Life Dashboard opened in Obsidian (fresh download with no data of your own yet, so it shows a day from the sample persona)
 
 In the file list on the left side of Obsidian, click `Life Dashboard.md` and switch to Reading view (the book icon in the top right). Until you have data of your own, it shows the most recent day from the sample persona.
 
@@ -705,7 +713,7 @@ The nine skills:
 | work-pm | Work PM | Starting work, finishing a ticket, estimating hours, planning the work week |
 | backup | Backup | Only when you ask: backs up the vault to your own private GitHub repo |
 | get-to-know | Get-to-know questions | Three questions a day for the first 30 days, writing down your context and preferences |
-| daily-reflection | Daily reflection | Looking back every night, logging thoughts, helping you find the bug |
+| daily-reflection | Daily reflection | Looking back every night, logging thoughts, helping you figure out what's off |
 | weekly-review | Sunday review | Every Sunday: reviewing the week and planning the next one |
 
 ## Help make it better

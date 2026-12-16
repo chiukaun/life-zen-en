@@ -51,8 +51,8 @@ To change a target, change it here and only here. Add the date after anything yo
 
 ## 🍳 Kitchen and fridge
 
-- Just an Instant Pot, an air fryer, and a microwave. No stove. Only plan home cooking that these three can handle, and filter recipe cards by "Gear"
-- Mini fridge, and the freezer only fits two or three things: keep two or three kinds of frozen protein on hand at a time (frozen salmon fillets, ground turkey, frozen brown rice, that kind of thing)
+- Cooks with an Instant Pot, an air fryer, and a microwave. Has a stove but won't stand over it after work. Only plan home cooking that these three can handle, and filter recipe cards by "Gear"
+- Apartment-size fridge, and the freezer only fits two or three things: keep two or three kinds of frozen protein on hand at a time (frozen salmon fillets, ground turkey, frozen brown rice, that kind of thing)
 - One Instant Pot: when it's busy making soup, the other dish goes in the air fryer or the microwave
 
 ## 🍽️ Plan rules
@@ -61,7 +61,7 @@ To change a target, change it here and only here. Add the date after anything yo
 - Office days: breakfast at home (hard-boiled eggs, a Fairlife shake, an English muffin, that kind of thing; make the eggs in the Instant Pot the night before), drip coffee from the coffee shop downstairs. Lunch out near work. Dinner depends on whether she's working late or climbing
 - Wednesday, work from home: all three meals can be home-cooked. Make two servings while she's at it and save one for the next day
 - Climbing days: plan by the climbing-day rule in [[Food Lessons]] ("My food rules")
-- Last-bite time, coffee, and sweet drink rules: follow the Life rules in [[About Me]] (Food)
+- Last-bite time, coffee, and sugary drink rules: follow the Life rules in [[About Me]] (Food)
 - Late-work days: have a protein snack at 4 PM (a hard-boiled egg, Greek yogurt, edamame) so she's not starving at dinner and eating whatever's around
 - Meals are built on protein plus lots of veggies. Both main meals get a little carb (2/3 cup brown rice, a sweet potato, an English muffin), not a lot
 - Mix it up: different cuisines, different cooking methods, different ingredients. No "plain boiled chicken breast with steamed broccoli" health food
@@ -70,7 +70,7 @@ To change a target, change it here and only here. Add the date after anything yo
 
 ## 🚫 Keep to a minimum
 
-- Large, full-sugar sweet drinks
+- Large, full-sugar sugary drinks
 - Alcohol, fried food, late-night snacks
 
 ## 📏 How we track
