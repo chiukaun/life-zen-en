@@ -1287,8 +1287,8 @@ function wxView(W) {
   let rain, lv;
   if (!late && (c.precipitation > 0 || wxWet(c.weather_code))) { rain = "It's raining now, bring an umbrella"; lv = 2; }
   else if (first) { rain = `${when}Bring an umbrella: rain likely from ${hr12(first.h)} (${Math.max(...hs.filter(x => x.t >= first.t).map(x => x.pp))}%)`; lv = 2; }
-  else if (pmax >= 30) { rain = `${when}Bring a compact umbrella (rain chance ${pmax}%)`; lv = 1; }
-  else { rain = `${when}No umbrella needed (rain chance ${pmax}%)`; lv = 0; }
+  else if (pmax >= 30) { rain = `${when}Bring a compact umbrella (${pmax}% rain)`; lv = 1; }
+  else { rain = `${when}No umbrella needed (${pmax}% rain)`; lv = 0; }
   const fmin = r0(Math.min(...hs.map(x => x.feel))), fmax = r0(Math.max(...hs.map(x => x.feel)));
   const uv = Math.max(...hs.map(x => x.uv)), ws = r0(Math.max(...hs.map(x => x.ws))), more = [];
   more.push(fmin <= 54 ? `Wear a warm coat (feels like ${fmin}°)` : fmin <= 63 ? `Wear a jacket (feels like ${fmin}°)` : fmin <= 70 ? `Bring a light jacket (feels like ${fmin}°)`
