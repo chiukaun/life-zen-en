@@ -18,7 +18,7 @@ done:
 Newest on top.
 
 ▋ 03-06
-- Waiting for the bakery to reply to the quote sent on 03-06. If there's no reply by 03-13, Hannah follows up with another DM (whether to follow up and how is Hannah's call)
+- Quote sent 3/6. No reply by 3/13? Hannah decides if and how to follow up.
 
 ## Retro
 

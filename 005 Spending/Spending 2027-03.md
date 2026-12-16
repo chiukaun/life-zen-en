@@ -11,7 +11,8 @@ Newest first.
 | Date | Place — Item | Amount | Category | Paid with | One-time big expense | Worth it? |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2027-03-09 | Coffee shop downstairs — drip coffee | 3.50 | Coffee | Apple Pay |  |  |
-| 2027-03-08 | Portillo's — two hot dogs and fries | 13.47 | Eating out | Apple Pay |  | Not worth it |
+| 2027-03-08 | Portillo's — regular fries | 3.89 | Eating out | Apple Pay |  |  |
+| 2027-03-08 | Portillo's — two hot dogs | 9.58 | Eating out | Apple Pay |  | Not worth it |
 | 2027-03-08 | Boba place — brown sugar boba milk tea, full sugar (team group order) | 7.25 | Sugary drinks | Venmo |  |  |
 | 2027-03-08 | Teriyaki place near work — chicken teriyaki bowl | 13.50 | Eating out | Apple Pay |  |  |
 | 2027-03-08 | Coffee shop downstairs — drip coffee | 3.50 | Coffee | Apple Pay |  |  |
