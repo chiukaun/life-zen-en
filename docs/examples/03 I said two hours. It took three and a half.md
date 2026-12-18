@@ -1,38 +1,38 @@
 # I said two hours. It took three and a half
 
-This is about the cafe menu illustration job that Hannah, the sample persona, took on.
+Hannah (our sample user) takes on a freelance job illustrating a cafe menu.
 
-What this example shows: when a ticket records both the estimate and the actual hours, plus a one-line retro once it's done, the next estimate doesn't have to be a gut call.
+What this shows: when a ticket records the estimate, the actual hours, and a one-line retro, the next estimate isn't a gut call.
 
 ## What happened
 
-Hannah took on a menu illustration job for a cafe, and the assistant split it into three tickets:
+Hannah took a menu illustration job for a cafe, and the assistant split it into three tickets:
 
-- [#12 Cafe menu illustration: sketches]: estimated 2 hours, actually took 2.5
+- [#12 Cafe menu illustration: sketches]: estimated 2 hours, took 2.5
 - [#14 Cafe menu illustration: line art]: estimated 2 hours (based on the sketches ticket)
-- [#15 Cafe menu illustration: color]: no estimate yet
+- [#15 Cafe menu illustration: color]: not estimated yet
 
-On the evening of March 3, the line art was scheduled for 8 to 10 PM. At 10, she said three of the items still needed their details, and she kept going until 11:30.
+On the evening of March 3, the line art was scheduled for 8 to 10 PM. At 10, she said three of the menu items still needed detail work, and she kept going until 11:30.
 
 ## How the assistant handled it
 
-At 11:30 that night, Hannah said the line art was done. The assistant followed the "Finishing a ticket" section of work-pm:
+At 11:30, Hannah said the line art was done. The assistant followed the "Finishing a ticket" section of work-pm:
 
-Assistant: Line art's done. It actually took 3.5 hours, 1.5 more than you estimated. What took longer than you expected?
+Assistant: Line art's done. It took 3.5 hours, 1.5 more than you estimated. What took longer than you expected?
 
 Hannah: Way more detail than the sketches.
 
 The assistant did three things:
 
-- Logged 3.5 actual hours on the ticket, and wrote the retro in her own words: "Way more detail than the sketches"
-- Added a line to the "Work rules of thumb" section of [[Work Habits]]: line art takes 1.75× as long as sketches
-- Went back and estimated [#15 Cafe menu illustration: color]: compared it against the two finished tickets, #12 and #14, and estimated 3.5 hours, split into two sessions (Wed 3/10, 8 to 10 PM, and Sat 3/13, 2 to 3:30 PM) instead of cramming it into one night
+- Logged 3.5 actual hours on the ticket and wrote the retro in her words: "Way more detail than the sketches"
+- Added a line to "Work rules of thumb" in [[Work Habits]]: line art takes 1.75× as long as sketches
+- Estimated [#15 Cafe menu illustration: color] from the two finished tickets, #12 and #14: 3.5 hours, split into two sessions (Wed 3/10, 8 to 10 PM, and Sat 3/13, 2 to 3:30 PM) instead of one long night
 
 ## Why this matters
 
 - People almost always underestimate how long things take. Logging the actual hours is the only way to find out by how much
-- A retro is just one sentence, but it gives the next estimate something to stand on
-- Splitting it into two sessions also protects her sleep: on 3/3 she drew line art until 11:30, and the next morning she wrote, "I lay down and my brain was still drawing coffee cups and croissants"
+- A retro is one sentence, but it gives the next estimate something to go on
+- Two sessions also protect her sleep: on 3/3 she drew line art until 11:30, and the next morning she wrote, "I lay down and my brain was still drawing coffee cups and croissants"
 
 ## Files used in this example
 
